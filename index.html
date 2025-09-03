@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apprendre le Néerlandais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Apprendre le Néerlandais</h1>
+        <nav>
+            <ul>
+                <li><a href="#" id="home-link">Accueil</a></li>
+                <li><a href="#" id="vocab-link">Vocabulaire par thème</a></li>
+                <li><a href="#" id="practice-link">Pratique</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page d'accueil -->
+        <section id="home-page" class="page active">
+            <h2>Bienvenue sur votre plateforme d'apprentissage du néerlandais</h2>
+            <div class="intro">
+                <p>Ce site vous propose différentes méthodes pour apprendre le néerlandais :</p>
+                <ul>
+                    <li>Vocabulaire français → néerlandais</li>
+                    <li>Vocabulaire néerlandais → français</li>
+                    <li>Conjugaison de verbes</li>
+                    <li>Construction de phrases</li>
+                    <li>Mode aléatoire (shuffle) pour varier les exercices</li>
+                </ul>
+                <p>Choisissez un mode d'apprentissage ci-dessous ou explorez le vocabulaire par thème.</p>
+            </div>
+
+            <div class="learning-options">
+                <h3>Modes d'apprentissage</h3>
+                <div class="options-grid">
+                    <div class="option-card" data-mode="fr-nl">
+                        <h4>Français → Néerlandais</h4>
+                        <p>Traduisez des mots du français vers le néerlandais</p>
+                    </div>
+                    <div class="option-card" data-mode="nl-fr">
+                        <h4>Néerlandais → Français</h4>
+                        <p>Traduisez des mots du néerlandais vers le français</p>
+                    </div>
+                    <div class="option-card" data-mode="conjugation">
+                        <h4>Conjugaison</h4>
+                        <p>Conjuguez des verbes néerlandais dans des phrases</p>
+                    </div>
+                    <div class="option-card" data-mode="word-order">
+                        <h4>Ordre des mots</h4>
+                        <p>Reconstituez des phrases en néerlandais</p>
+                    </div>
+                    <div class="option-card" data-mode="shuffle">
+                        <h4>Mode Aléatoire</h4>
+                        <p>Mélangez tous les types d'exercices</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page de vocabulaire par thème -->
+        <section id="vocab-page" class="page">
+            <h2>Vocabulaire par thème</h2>
+            <div class="theme-selector">
+                <select id="theme-select">
+                    <option value="">Sélectionnez un thème</option>
+                </select>
+            </div>
+            <div id="vocab-list" class="vocab-container"></div>
+        </section>
+
+        <!-- Page de pratique -->
+        <section id="practice-page" class="page">
+            <div id="practice-header">
+                <h2 id="practice-title">Pratique</h2>
+                <div class="score">Score: <span id="score">0</span></div>
+            </div>
+            
+            <div id="exercise-container">
+                <div id="start-screen">
+                    <p>Choisissez un mode d'apprentissage depuis la page d'accueil pour commencer.</p>
+                </div>
+                
+                <div id="exercise-content" class="hidden">
+                    <div id="progress">Question <span id="current">1</span>/<span id="total">10</span></div>
+                    
+                    <div id="question-container">
+                        <!-- Le contenu de l'exercice sera généré dynamiquement -->
+                    </div>
+                    
+                    <div id="answer-container">
+                        <input type="text" id="user-answer" placeholder="Votre réponse...">
+                        <button id="submit-answer">Valider</button>
+                    </div>
+                    
+                    <div id="result-container" class="hidden">
+                        <p id="result-text"></p>
+                        <button id="next-question">Question suivante</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Site d'apprentissage du néerlandais - 2023</p>
+    </footer>
+
+    <script src="data.json"></script>
+    <script src="script.js"></script>
+</body>
+</html>
